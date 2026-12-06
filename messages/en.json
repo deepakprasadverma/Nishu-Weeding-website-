@@ -1,0 +1,163 @@
+{
+  "common": {
+    "openInvitation": "Open Invitation",
+    "tapToEnter": "Tap to reveal the royal celebration & begin music",
+    "skipIntro": "Enter silently",
+    "saveTheDate": "Save the Date",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "celebrationBegun": "The Celebrations Have Begun!",
+    "shareInvite": "Share Invitation",
+    "copied": "Link copied to clipboard!",
+    "muteMusic": "Mute music",
+    "playMusic": "Play music",
+    "switchLanguage": "हिन्दी",
+    "scrollDown": "Scroll to explore"
+  },
+  "nav": {
+    "story": "Our Story",
+    "events": "Events",
+    "venue": "Venue",
+    "rsvp": "RSVP",
+    "gallery": "Gallery",
+    "travel": "Stay & Travel",
+    "wishes": "Wishes",
+    "faq": "FAQ"
+  },
+  "greeting": {
+    "badge": "Personal Royal Invitation",
+    "dear": "Dear",
+    "generalGuest": "Dear Family & Friends",
+    "generalMessage": "Together with our families, we joyfully invite you to join us in Jaipur as we celebrate love, tradition, and forever.",
+    "personalMessage": "Our hearts are full knowing you will be part of our most cherished milestone. Your warmth and blessings mean the world to us.",
+    "seatsAllocated": "Allotted Seats",
+    "seatSingular": "Guest",
+    "seatPlural": "Guests",
+    "invitedTo": "Invited Ceremonies",
+    "rsvpNow": "Confirm Your RSVP",
+    "editRsvp": "Update Your RSVP"
+  },
+  "story": {
+    "eyebrow": "Our Journey",
+    "title": "From a Chance Coffee to Seven Vows",
+    "subtitle": "Every chapter brought us closer to this celebration with you."
+  },
+  "events": {
+    "eyebrow": "Wedding Itinerary",
+    "title": "Five Celebrations of Love & Tradition",
+    "subtitle": "Join us across four unforgettable days in the Pink City.",
+    "dressCode": "Dress Code",
+    "addToCalendar": "Add to Calendar",
+    "getDirections": "Get Directions",
+    "invitedBadge": "Invited"
+  },
+  "venue": {
+    "eyebrow": "The Royal Venue",
+    "title": "Where We Say I Do",
+    "addressLabel": "Palace Address",
+    "parkingLabel": "Valet & Parking",
+    "weatherLabel": "Weather & Attire Tip",
+    "openMaps": "Open in Google Maps"
+  },
+  "rsvp": {
+    "eyebrow": "Kindly Reply",
+    "title": "Confirm Your Presence",
+    "subtitle": "Please RSVP by 25 January 2027 so we may prepare a warm royal welcome.",
+    "generalNote": "Received a personalized WhatsApp invite link? Open your unique /invite link to RSVP with your family seat allocation, or leave your details below via WhatsApp.",
+    "attendingQuestion": "Will you be gracing us with your presence?",
+    "attendingYes": "Joyfully Accepts",
+    "attendingNo": "Regretfully Declines",
+    "selectEvents": "Select Ceremonies You Will Attend",
+    "guestCount": "Number of Guests Attending",
+    "maxAllowed": "Maximum allotted",
+    "mealPreference": "Dietary & Meal Preference",
+    "meals": {
+      "VEG": "Pure Vegetarian",
+      "JAIN": "Jain (No Onion/Garlic)",
+      "NON_VEG": "Vegetarian & Non-Vegetarian"
+    },
+    "messageLabel": "Message or Special Requests for the Couple",
+    "messagePlaceholder": "Arrival notes, allergies, or a warm blessing...",
+    "submitButton": "Submit RSVP",
+    "updateButton": "Update RSVP",
+    "submitting": "Saving your response...",
+    "confirmedTitle": "RSVP Confirmed with Love!",
+    "declinedTitle": "We Will Miss You!",
+    "confirmedSubtitle": "Thank you for confirming. You can revisit this same link anytime to update your details.",
+    "declinedSubtitle": "Thank you for letting us know. Your blessings will always be with us.",
+    "editAgain": "Edit RSVP Details",
+    "selectAtLeastOneEvent": "Please select at least one ceremony you plan to attend."
+  },
+  "gallery": {
+    "eyebrow": "Captured Moments",
+    "title": "A Glimpse of Our Forever",
+    "subtitle": "Tap any photograph to view in full detail.",
+    "close": "Close preview",
+    "prev": "Previous image",
+    "next": "Next image"
+  },
+  "family": {
+    "eyebrow": "With Blessings",
+    "title": "Two Families Becoming One",
+    "brideSide": "Bride’s Family",
+    "groomSide": "Groom’s Family"
+  },
+  "travel": {
+    "eyebrow": "Hospitality",
+    "title": "Stay & Travel Guide",
+    "subtitle": "Everything you need for a comfortable journey to Jaipur.",
+    "airport": "Nearest Airport",
+    "railway": "Nearest Railway Station",
+    "chauffeur": "Airport Transfers & Cabs",
+    "hotelsTitle": "Recommended Stays",
+    "bookingCode": "Wedding Code",
+    "callHotel": "Call Hotel",
+    "viewMap": "View Map"
+  },
+  "guestbook": {
+    "eyebrow": "Blessings & Wishes",
+    "title": "Leave a Note for the Couple",
+    "subtitle": "Share your love and blessings for Ananya & Rohan’s new journey.",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "e.g., Meera & Rajiv Kapoor",
+    "relationLabel": "Relation / City (Optional)",
+    "relationPlaceholder": "e.g., College Friend · Mumbai",
+    "messageLabel": "Your Blessing",
+    "messagePlaceholder": "Write a heartfelt wish for the couple...",
+    "submit": "Send Blessing",
+    "sending": "Sending...",
+    "pendingNotice": "Thank you! Your wish has been received and will appear in the carousel once approved by the family.",
+    "emptyWishes": "Be the first to bless the couple!"
+  },
+  "shagun": {
+    "eyebrow": "Blessings & Shagun",
+    "title": "Digital Shagun Envelope",
+    "copyUpi": "Copy UPI ID",
+    "upiCopied": "UPI ID copied!",
+    "scanHint": "Scan with any UPI app (GPay, PhonePe, Paytm)"
+  },
+  "livestream": {
+    "eyebrow": "Join From Anywhere",
+    "title": "Watch the Wedding Live",
+    "subtitle": "For dear ones celebrating with us across the miles, tune into our live ceremony broadcast on 14 February 2027 at 7:30 PM IST."
+  },
+  "faq": {
+    "eyebrow": "Questions & Contacts",
+    "title": "Everything You Need to Know",
+    "contactTitle": "Family Concierge",
+    "call": "Call",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "withLove": "With infinite love & gratitude,",
+    "backToTop": "Back to Top",
+    "adminLink": "Host Admin"
+  },
+  "notFound": {
+    "title": "Invitation Page Not Found",
+    "description": "We couldn’t find the invite page you were looking for. Please check your WhatsApp link or return to the main wedding celebration.",
+    "backHome": "Return to Wedding Home"
+  }
+}

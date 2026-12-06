@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #fbf6ee;
+  color: #2a1810;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #fbf6ee;
+  color: #2a1810;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #b68a22 0%, #f1d98a 45%, #d4af37 70%, #825d16 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.royal-card-border {
+  background-image: linear-gradient(to bottom right, rgba(212, 175, 55, 0.35), rgba(128, 0, 32, 0.15));
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5ebd9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c59b27;
+  border-radius: 9999px;
+}

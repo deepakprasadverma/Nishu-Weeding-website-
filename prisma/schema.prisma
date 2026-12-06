@@ -1,0 +1,54 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Guest {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  name          String
+  familyTitle   String   @default("")
+  phone         String   @default("")
+  maxGuests     Int      @default(2)
+  invitedEvents String   @default("[\"haldi\",\"mehendi\",\"sangeet\",\"wedding\",\"reception\"]")
+  notes         String   @default("")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  rsvp          Rsvp?
+}
+
+model Rsvp {
+  id              String   @id @default(cuid())
+  guestId         String   @unique
+  guest           Guest    @relation(fields: [guestId], references: [id], onDelete: Cascade)
+  status          String   @default("CONFIRMED") // CONFIRMED | DECLINED
+  attendingEvents String   @default("[]")
+  guestCount      Int      @default(1)
+  mealPreference  String   @default("VEG") // VEG | NON_VEG | JAIN
+  message         String   @default("")
+  submittedAt     DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Wish {
+  id        String   @id @default(cuid())
+  guestName String
+  relation  String   @default("")
+  message   String
+  approved  Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model SiteSetting {
+  id                 String   @id @default("default")
+  showGiftSection    Boolean  @default(true)
+  showLiveStream     Boolean  @default(true)
+  liveStreamUrl      String   @default("https://www.youtube.com/embed/jfKfPfyJRdk")
+  showMusic          Boolean  @default(true)
+  showOpeningCurtain Boolean  @default(true)
+  updatedAt          DateTime @updatedAt
+}
