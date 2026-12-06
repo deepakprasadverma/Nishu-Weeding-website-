@@ -16,7 +16,7 @@ const SAMPLE_GUESTS = [
       attendingEvents: ['haldi', 'mehendi', 'sangeet', 'wedding', 'reception'],
       guestCount: 4,
       mealPreference: 'VEG',
-      message: 'Counting down the days! So excited for Jaipur.',
+      message: 'Counting down the days! So excited for the celebrations in Jamua & Hazaribag.',
     },
   },
   {
@@ -146,7 +146,7 @@ const SAMPLE_WISHES = [
     guestName: 'Meera & Rajiv Kapoor',
     relation: 'Family Friends · New Delhi',
     message:
-      'May your journey together be filled with laughter, patience, and the timeless magic of Jaipur evenings. Blessings always!',
+      'May your journey together be filled with laughter, patience, and unforgettable wedding evenings. Blessings always!',
     approved: true,
   },
   {

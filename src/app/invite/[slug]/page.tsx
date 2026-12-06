@@ -19,7 +19,7 @@ export async function generateMetadata({
   const displayName = guest.familyTitle || guest.name;
   return {
     title: `${displayName} — You're Invited! | ${WEDDING_CONFIG.couple.bride.firstName.en} & ${WEDDING_CONFIG.couple.groom.firstName.en}`,
-    description: `Dear ${displayName}, join us at ${WEDDING_CONFIG.venue.name.en}, Jaipur on ${WEDDING_CONFIG.weddingDate.display.en}.`,
+    description: `Dear ${displayName}, join us in ${WEDDING_CONFIG.weddingDate.city.en} on ${WEDDING_CONFIG.weddingDate.display.en}.`,
     openGraph: {
       title: `Royal Wedding Invitation for ${displayName}`,
       description: WEDDING_CONFIG.seo.description,

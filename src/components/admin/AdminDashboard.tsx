@@ -732,7 +732,7 @@ export function AdminDashboard({
                     const origin =
                       typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000';
                     const inviteUrl = `${origin}/invite/${guest.slug}`;
-                    const whatsappMessage = `Namaste ${guest.familyTitle || guest.name}! With great joy, we invite you to celebrate the wedding of ${WEDDING_CONFIG.couple.bride.firstName.en} & ${WEDDING_CONFIG.couple.groom.firstName.en} in Jaipur (${WEDDING_CONFIG.weddingDate.display.en}). View your personal invitation & RSVP here: ${inviteUrl}`;
+                    const whatsappMessage = `Namaste ${guest.familyTitle || guest.name}! With great joy, we invite you to celebrate the wedding of ${WEDDING_CONFIG.couple.bride.firstName.en} & ${WEDDING_CONFIG.couple.groom.firstName.en} (${WEDDING_CONFIG.weddingDate.display.en} · ${WEDDING_CONFIG.weddingDate.city.en}). View your personal invitation & RSVP here: ${inviteUrl}`;
 
                     return (
                       <div

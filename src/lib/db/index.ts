@@ -27,7 +27,7 @@ const FALLBACK_WISHES: WishRecord[] = [
     guestName: 'Meera & Rajiv Kapoor',
     relation: 'Family Friends · New Delhi',
     message:
-      'May your journey together be filled with laughter, patience, and the timeless magic of Jaipur evenings. Blessings always!',
+      'May your journey together be filled with laughter, patience, and unforgettable wedding evenings. Blessings always!',
     approved: true,
     createdAt: new Date(0).toISOString(),
   },

@@ -44,7 +44,7 @@ export function FloatingControls() {
     const text =
       locale === 'hi'
         ? `${WEDDING_CONFIG.couple.bride.firstName.hi} और ${WEDDING_CONFIG.couple.groom.firstName.hi} के शाही विवाह समारोह में पधारने का स्नेह निमंत्रण!`
-        : `You are warmly invited to the wedding of ${WEDDING_CONFIG.couple.bride.firstName.en} & ${WEDDING_CONFIG.couple.groom.firstName.en} in Jaipur!`;
+        : `You are warmly invited to the wedding of ${WEDDING_CONFIG.couple.bride.firstName.en} & ${WEDDING_CONFIG.couple.groom.firstName.en} in ${WEDDING_CONFIG.weddingDate.city.en}!`;
 
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {
